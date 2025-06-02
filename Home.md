@@ -1,3 +1,3 @@
 # Introduction
-### Welcome to the FolderManager wiki!
+**Welcome to the FolderManager wiki!**
 Infos coming soon!
