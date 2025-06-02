@@ -13,7 +13,7 @@ Our support discord: [discord.gg/nicekype](https://discord.gg/nicekype)
 > Table of Contents:
 * [Home](https://github.com/NiceKype/nkFolderManager/wiki)
     * [Introduction](https://github.com/NiceKype/nkFolderManager/wiki#introduction)
-        * [What is the nkFolderManager?](https://github.com/NiceKype/nkFolderManager/wiki#introduction)
+        * [What is the nkFolderManager?](https://github.com/NiceKype/nkFolderManager/wiki#what-is-the-nkfoldermanager)
 * [Getting Started](https://github.com/NiceKype/nkFolderManager/wiki/Getting-Started)
     * [Requirements](https://github.com/NiceKype/nkFolderManager/wiki/Getting-Started#requirements)
     * [Installation](https://github.com/NiceKype/nkFolderManager/wiki/Getting-Started#installation)
