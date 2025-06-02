@@ -1,3 +1,18 @@
+# Requirements
+**nkFolderManager** does'nt have many requirements to function properly.<br>
+Here are the important things:
+
+* A webspace or better a webserver
+* 3MB Disk Space
+* MySQL or MariaDB Database
+* 5 Minutes of your time
+
+<br>
+
+***
+
+<br>
+
 # Installation
 This tool is very easy to install. Just follow the upcoming few steps and have fun with the nkFolderManager.
 
