@@ -1,1 +1,1 @@
-Copyright (c) NiceKype
+Copyright © 2025 [NiceKype](https://www.nicekype.de)
