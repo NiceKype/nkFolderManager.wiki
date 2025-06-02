@@ -35,7 +35,7 @@ mysql
 
 2. Create the database; replace _**YOURNAME**_ with your selected database name
 ```mysql
-create DATABASE YOURNAME;
+CREATE DATABASE YOURNAME;
 ```
 
 3. Create a database user (if your don't have one); replace _**USERNAME**_ with your selected username and _**PASSWORD**_ with the password you want
